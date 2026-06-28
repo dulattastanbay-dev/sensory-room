@@ -1,0 +1,22 @@
+<svg width="248" height="48" viewBox="0 0 248 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sensory Room">
+  <defs>
+    <linearGradient id="lgMark" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7B6EF6"/>
+      <stop offset="1" stop-color="#A8E6CF"/>
+    </linearGradient>
+    <linearGradient id="lgWord" x1="56" y1="0" x2="248" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C7E9DA"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Mark: soft squircle with a calming "breathing" swirl -->
+  <rect x="2" y="6" width="36" height="36" rx="12" fill="url(#lgMark)"/>
+  <path d="M11 24c0-5.2 4.1-9 9-9 3.4 0 5.1 1.9 5.1 4 0 4.6-9.1 3.1-9.1 7.7 0 2.4 2.1 4.3 5.6 4.3 3.6 0 6.4-2.2 7.4-4.4"
+        stroke="#0B1F45" stroke-width="2.6" stroke-linecap="round" fill="none" opacity="0.9"/>
+  <circle cx="29.5" cy="16.5" r="2.4" fill="#0B1F45" opacity="0.9"/>
+
+  <!-- Wordmark -->
+  <text x="50" y="27" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="0.5" fill="url(#lgWord)">SENSORY</text>
+  <text x="51" y="40" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" letter-spacing="4.2" fill="#A8E6CF">R O O M S</text>
+</svg>

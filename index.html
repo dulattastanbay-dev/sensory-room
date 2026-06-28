@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sensory Rooms — сенсорные комнаты в школах Алматы. Доказательная поддержка психологического благополучия школьников: исследования, оборудование и просвещение.">
+  <meta name="theme-color" content="#0B1F45">
+  <link rel="icon" href="./img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="./style.css">
+  <title>Sensory Rooms — сенсорные комнаты в школах Алматы</title>
+</head>
+<body>
+
+<!-- SCROLL PROGRESS -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header id="siteHeader">
+  <a href="index.html" class="brand"><img src="./img/logo.svg" alt="Sensory Rooms"></a>
+  <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <nav id="nav">
+    <div class="nav-dd">
+      <a href="index.html" class="nav-dd-trigger active">ГЛАВНАЯ <i class="fa-solid fa-chevron-down nav-caret"></i></a>
+      <div class="nav-dd-menu">
+        <a href="index.html#about-project">О проекте</a>
+        <div class="nav-dd-sub">
+          <span class="nav-dd-sub-trigger">Школы <i class="fa-solid fa-chevron-right"></i></span>
+          <div class="nav-dd-sub-menu">
+            <a href="index.html#school-34">Гимназия №34</a>
+            <a href="index.html#school-65">Гимназия №65</a>
+            <a href="index.html#school-191">Школа №191</a>
+            <a href="index.html#school-rfmsh">РФМШ</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="research.html">RESEARCH</a>
+    <a href="awareness.html">AWARENESS</a>
+    <a href="sponsors.html">СПОНСОРАМ</a>
+    <a href="about.html">КОМАНДА</a>
+    <a href="contact.html">КОНТАКТЫ</a>
+  </nav>
+  <a href="contact.html#request" class="nav-btn" id="request-btn">ЗАПРОСИТЬ КОМНАТУ</a>
+</header>
+
+<!-- ─── HERO ─────────────────────────────────────── -->
+<section class="hero hero-left">
+  <div class="hero-mesh" aria-hidden="true"></div>
+  <div class="hero-container">
+    <span class="hero-eyebrow reveal">Almaty · Доказательная поддержка</span>
+    <h1 class="reveal reveal-delay-1">Место, где ребёнок может <span class="grad-text">выдохнуть</span></h1>
+    <p class="reveal reveal-delay-2">Мы создаём сенсорные комнаты в школах Алматы и доказываем их эффективность научно — чтобы каждый ученик мог восстановиться после стресса.</p>
+    <div class="hero-actions reveal reveal-delay-3">
+      <a href="contact.html#request" class="nav-btn btn-magnetic">Запросить комнату</a>
+      <a href="research.html" class="btn btn-ghost btn-magnetic">Смотреть исследование <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="hero-quickstats reveal reveal-delay-4">
+      <div><strong class="impact-number" data-count="4">0</strong><span>сенсорных комнаты</span></div>
+      <div><strong class="impact-number" data-count="2" data-suffix="×">0</strong><span>лучше восстановление</span></div>
+      <div><strong class="impact-number" data-count="300" data-suffix="+">0</strong><span>учеников охвачено</span></div>
+    </div>
+  </div>
+  <svg class="hero-wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,32 C240,72 480,0 720,24 C960,48 1200,8 1440,36 L1440,64 L0,64 Z"></path>
+  </svg>
+</section>
+
+<!-- ─── PARTNERS MARQUEE ─────────────────────────── -->
+<section class="sponsor-section">
+  <h3>Нам доверяют школы и партнёры</h3>
+  <div class="carousel">
+    <div class="carousel-track">
+      <div class="carousel-logos">
+        <span class="logo-chip">Гимназия №34</span>
+        <span class="logo-chip">Гимназия №65</span>
+        <span class="logo-chip">Школа №191</span>
+        <span class="logo-chip">РФМШ</span>
+        <span class="logo-chip">КДЛ Олимп</span>
+        <span class="logo-chip">Альтернатива SM</span>
+        <span class="logo-chip">SkillMatrix</span>
+        <span class="logo-chip">Baytak Dala</span>
+      </div>
+      <div class="carousel-logos" aria-hidden="true">
+        <span class="logo-chip">Гимназия №34</span>
+        <span class="logo-chip">Гимназия №65</span>
+        <span class="logo-chip">Школа №191</span>
+        <span class="logo-chip">РФМШ</span>
+        <span class="logo-chip">КДЛ Олимп</span>
+        <span class="logo-chip">Альтернатива SM</span>
+        <span class="logo-chip">SkillMatrix</span>
+        <span class="logo-chip">Baytak Dala</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── ABOUT PROJECT ────────────────────────────── -->
+<section id="about-project" class="about-project-section">
+  <div class="container">
+    <span class="facts-eyebrow reveal">О проекте</span>
+    <h2 class="section-title reveal reveal-delay-1">Сенсорная комната — это не роскошь, а инструмент</h2>
+    <div class="about-grid">
+      <div class="about-text reveal reveal-delay-1">
+        <p>После контрольных и экзаменов школьники продолжают испытывать стресс, а обычная перемена не всегда помогает восстановиться. <strong>Sensory Rooms</strong> — это спокойные, структурированные пространства, где ученик может снять напряжение и вернуться к учёбе собранным.</p>
+        <p>Мы не просто оснащаем комнаты — мы измеряем результат. Совместно с лабораторией КДЛ Олимп мы провели исследование и доказали, что восстановление после сенсорной комнаты вдвое эффективнее.</p>
+      </div>
+      <div class="about-goal reveal reveal-delay-2">
+        <span class="about-goal-tag">Наша цель</span>
+        <p>Чтобы у каждого ребёнка в школе было место, где можно выдохнуть — и научно подтверждённая поддержка благополучия.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── IMPACT COUNTERS ──────────────────────────── -->
+<section class="impact">
+  <div class="impact-grid">
+    <div class="impact-stat reveal">
+      <span class="impact-number" data-count="4">0</span>
+      <p>сенсорные комнаты открыты в школах Алматы</p>
+    </div>
+    <div class="impact-stat reveal reveal-delay-1">
+      <span class="impact-number" data-count="300" data-suffix="+">0</span>
+      <p>школьников получили доступ к поддержке</p>
+    </div>
+    <div class="impact-stat reveal reveal-delay-2">
+      <span class="impact-number" data-count="2" data-suffix="×">0</span>
+      <p>более выраженное восстановление после стресса</p>
+    </div>
+    <div class="impact-stat reveal reveal-delay-3">
+      <span class="impact-number" data-count="100" data-suffix="%">0</span>
+      <p>учеников оценили комнату на 4–5 из 5</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── WHY EFFECTIVE ────────────────────────────── -->
+<section class="why-effective">
+  <div class="container">
+    <span class="facts-eyebrow reveal">Почему это работает</span>
+    <h2 class="reveal reveal-delay-1">Три причины, почему сенсорная среда помогает</h2>
+    <p class="why-effective-lead reveal reveal-delay-2">Мы опираемся не на ощущения, а на биологические показатели стресса и обратную связь самих учеников.</p>
+    <div class="why-effective-grid">
+      <div class="why-card reveal reveal-delay-1 tilt">
+        <span class="why-card-num">01</span>
+        <h4>Снижает уровень стресса</h4>
+        <p>Мягкий свет, тактильные элементы и тишина запускают восстановление нервной системы — это видно по уровню кортизола.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-2 tilt">
+        <span class="why-card-num">02</span>
+        <h4>Возвращает концентрацию</h4>
+        <p>10–15 минут в спокойной среде помогают ученику переключиться и вернуться к занятиям собранным и отдохнувшим.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-3 tilt">
+        <span class="why-card-num">03</span>
+        <h4>Поддерживает всех детей</h4>
+        <p>Это ресурс не только для нейроразнообразных учеников, а универсальное пространство поддержки для каждого.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── ROOMS GALLERY (schools) ──────────────────── -->
+<section class="rooms">
+  <div class="container">
+    <span class="facts-eyebrow reveal">Наши комнаты</span>
+    <h2 class="reveal reveal-delay-1">Сенсорные комнаты в школах Алматы</h2>
+    <p class="rooms-lead reveal reveal-delay-2">Нажмите на комнату, чтобы посмотреть фото.</p>
+    <div class="rooms-grid">
+      <button id="school-34" class="room-item reveal reveal-delay-1" data-school="Гимназия №34" data-images="./img/34 школа сенсори.JPG.jpeg,./img/Сенсорная комната_001_03.jpg.jpeg">
+        <img src="./img/34 школа сенсори.JPG.jpeg" alt="Сенсорная комната — Гимназия №34" loading="lazy">
+        <span class="room-fallback" aria-hidden="true"><i class="fa-solid fa-couch"></i></span>
+        <span class="room-count"><i class="fa-solid fa-images"></i> <span class="room-count-n">1</span></span>
+        <span class="room-zoom"><i class="fa-solid fa-expand"></i></span>
+        <span class="room-name">Гимназия №34</span>
+      </button>
+      <button id="school-65" class="room-item reveal reveal-delay-2" data-school="Гимназия №65" data-images="./img/65 сенсори.jpeg">
+        <img src="./img/65 сенсори.jpeg" alt="Сенсорная комната — Гимназия №65" loading="lazy">
+        <span class="room-fallback" aria-hidden="true"><i class="fa-solid fa-couch"></i></span>
+        <span class="room-count"><i class="fa-solid fa-images"></i> <span class="room-count-n">1</span></span>
+        <span class="room-zoom"><i class="fa-solid fa-expand"></i></span>
+        <span class="room-name">Гимназия №65</span>
+      </button>
+      <button id="school-191" class="room-item reveal reveal-delay-3" data-school="Школа №191" data-images="./img/191 сенсори.jpeg">
+        <img src="./img/191 сенсори.jpeg" alt="Сенсорная комната — Школа №191" loading="lazy">
+        <span class="room-fallback" aria-hidden="true"><i class="fa-solid fa-couch"></i></span>
+        <span class="room-count"><i class="fa-solid fa-images"></i> <span class="room-count-n">1</span></span>
+        <span class="room-zoom"><i class="fa-solid fa-expand"></i></span>
+        <span class="room-name">Школа №191</span>
+      </button>
+      <button id="school-rfmsh" class="room-item reveal reveal-delay-4" data-school="РФМШ" data-images="./img/рфмш сенсори.jpeg">
+        <img src="./img/рфмш сенсори.jpeg" alt="Сенсорная комната — РФМШ" loading="lazy">
+        <span class="room-fallback" aria-hidden="true"><i class="fa-solid fa-couch"></i></span>
+        <span class="room-count"><i class="fa-solid fa-images"></i> <span class="room-count-n">1</span></span>
+        <span class="room-zoom"><i class="fa-solid fa-expand"></i></span>
+        <span class="room-name">РФМШ</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ─── HOW IT WORKS ─────────────────────────────── -->
+<section class="how-it-works">
+  <div class="container">
+    <h2 class="how-title reveal">Как открыть комнату в вашей школе</h2>
+    <div class="steps-grid">
+      <div class="step-card reveal reveal-delay-1">
+        <span class="step-num">01</span>
+        <h4>Заявка</h4>
+        <p>Школа или родительский комитет оставляет заявку через форму на сайте.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-2">
+        <span class="step-num">02</span>
+        <h4>Оценка пространства</h4>
+        <p>Мы подбираем помещение и составляем план оборудования под задачи школы.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-3">
+        <span class="step-num">03</span>
+        <h4>Оснащение</h4>
+        <p>Устанавливаем оборудование: освещение, тактильные и звуковые элементы.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-4">
+        <span class="step-num">04</span>
+        <h4>Обучение</h4>
+        <p>Проводим инструктаж для педагогов — как использовать комнату безопасно.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-5">
+        <span class="step-num">05</span>
+        <h4>Просвещение</h4>
+        <p>Мастер-классы для учеников и родителей о нейроразнообразии.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-5">
+        <span class="step-num">06</span>
+        <h4>Сопровождение</h4>
+        <p>Поддерживаем школу и собираем обратную связь для улучшений.</p>
+      </div>
+    </div>
+    <div class="cta-row reveal">
+      <a href="contact.html#request" class="btn-outline btn">Запросить сенсорную комнату</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PROOF TEASERS ────────────────────────────── -->
+<section class="proof-teasers">
+  <div class="proof-grid">
+    <a href="research.html" class="proof-card reveal reveal-delay-1">
+      <span class="proof-tag">Research</span>
+      <h3>Мы доказали это научно</h3>
+      <p>Совместно с лабораторией КДЛ Олимп мы измерили кортизол, давление и пульс. Восстановление после сенсорной комнаты оказалось вдвое сильнее, чем после обычной перемены.</p>
+      <span class="proof-link">Смотреть результаты <i class="fa-solid fa-arrow-right"></i></span>
+    </a>
+    <a href="awareness.html" class="proof-card reveal reveal-delay-2">
+      <span class="proof-tag">Awareness</span>
+      <h3>Мы рассказываем об этом</h3>
+      <p>Через мастер-классы и встречи мы делаем нейроразнообразие понятным для школьников, учителей и родителей — и формируем культуру принятия.</p>
+      <span class="proof-link">Наши инициативы <i class="fa-solid fa-arrow-right"></i></span>
+    </a>
+  </div>
+</section>
+
+<!-- ─── INTERNATIONAL ────────────────────────────── -->
+<section class="international">
+  <div class="container">
+    <span class="facts-eyebrow reveal">Мировой опыт</span>
+    <h2 class="reveal reveal-delay-1">Идея, которая работает по всему миру</h2>
+    <div class="intl-grid">
+      <div class="intl-card reveal reveal-delay-1 tilt">
+        <div class="intl-photo"><img src="./img/Kingston_room.jpg.jpeg" alt="Сенсорная комната — Kingston University London" loading="lazy"></div>
+        <div class="intl-logo"><img src="./img/Kingston University London logo.png" alt="Kingston University London" loading="lazy"></div>
+        <span class="intl-country">Великобритания</span>
+        <h4>Kingston University London</h4>
+        <p>Сенсорные пространства как часть инклюзивной среды британского университета.</p>
+      </div>
+      <div class="intl-card reveal reveal-delay-2 tilt">
+        <div class="intl-photo"><img src="./img/Virginia Tech room.jpg.jpeg" alt="Сенсорная комната — Virginia Tech" loading="lazy"></div>
+        <div class="intl-logo"><img src="./img/Virginia-Tech-Logo.png" alt="Virginia Tech" loading="lazy"></div>
+        <span class="intl-country">США</span>
+        <h4>Virginia Tech</h4>
+        <p>Зоны саморегуляции для снижения стресса и поддержки студентов в кампусе.</p>
+      </div>
+      <div class="intl-card reveal reveal-delay-3 tilt">
+        <div class="intl-photo"><img src="./img/Saint Louis room.jpg.jpeg" alt="Сенсорная комната — Saint Louis University" loading="lazy"></div>
+        <div class="intl-logo"><img src="./img/saint louis university logo.png" alt="Saint Louis University" loading="lazy"></div>
+        <span class="intl-country">США</span>
+        <h4>Saint Louis University</h4>
+        <p>Мультисенсорная среда как инструмент благополучия и инклюзии в университете.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── HELP MORE (awareness teaser) ─────────────── -->
+<section class="help-more">
+  <div class="help-more-inner">
+    <span class="facts-eyebrow reveal">Больше, чем комнаты</span>
+    <h2 class="reveal reveal-delay-1">Мы меняем отношение, а не только пространство</h2>
+    <p class="reveal reveal-delay-2">Сенсорные комнаты — это начало. Через исследования, мастер-классы и медиа мы формируем культуру, в которой нейроразнообразие принимают, а не стигматизируют.</p>
+    <a href="awareness.html" class="cta-banner reveal reveal-delay-3">
+      <div>
+        <span class="cta-banner-tag">Awareness</span>
+        <strong>Узнайте, как мы рассказываем о нейроразнообразии</strong>
+      </div>
+      <span class="cta-banner-arrow">Перейти <i class="fa-solid fa-arrow-right"></i></span>
+    </a>
+  </div>
+</section>
+
+<!-- ─── DONATE CTA ───────────────────────────────── -->
+<section class="donate-cta">
+  <div class="container reveal">
+    <h2>Помогите открыть следующую комнату</h2>
+    <p>Ваша поддержка напрямую увеличивает число детей, у которых появляется место, где можно выдохнуть.</p>
+    <a href="sponsors.html#donate" class="nav-btn btn-magnetic">Поддержать проект</a>
+  </div>
+</section>
+
+<footer>
+  <a href="index.html"><img src="./img/logo.svg" alt="Sensory Rooms"></a>
+  <span>&copy; 2026 Проект Sensory Room. Все права защищены.</span>
+  <div class="footer-links">
+    <a href="index.html#about-project">О проекте</a>
+    <a href="research.html">Research</a>
+    <a href="awareness.html">Awareness</a>
+    <a href="sponsors.html">Спонсорам</a>
+    <a href="about.html">Команда</a>
+    <a href="contact.html">Контакты</a>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+  <button class="lightbox-close" id="lbClose" aria-label="Закрыть"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lightbox-nav lightbox-prev" id="lbPrev" aria-label="Назад"><i class="fa-solid fa-chevron-left"></i></button>
+  <figure class="lightbox-figure">
+    <img id="lbImage" src="" alt="">
+    <figcaption id="lbCaption"></figcaption>
+    <span class="lightbox-counter" id="lbCounter"></span>
+  </figure>
+  <button class="lightbox-nav lightbox-next" id="lbNext" aria-label="Вперёд"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+
+<button id="backToTop" class="back-to-top" aria-label="Наверх"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="./script.js"></script>
+</body>
+</html>
